@@ -8,7 +8,7 @@ const SALON = {
   },
   currency: { ro: "lei", ru: "лей", en: "MDL" },
   sheet: "",
-  booking: "https://t.me/+37376851101",
+  booking: "https://t.me/dancchik_jane",
   phone: "+373 22 00 00 00",
   address: "str. Exemplu 12, Chișinău",
   hours: {
